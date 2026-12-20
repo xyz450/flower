@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="永生花礼盒">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf5ea"/>
+      <stop offset="1" stop-color="#f8f1df"/>
+    </linearGradient>
+    <linearGradient id="boxBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#f0dfc3"/>
+    </linearGradient>
+    <linearGradient id="boxLid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e8"/>
+      <stop offset="1" stop-color="#f5e8d2"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eca9a6"/>
+      <stop offset="1" stop-color="#d9838a"/>
+    </linearGradient>
+    <radialGradient id="rosePink" cx=".38" cy=".32" r=".85">
+      <stop offset="0" stop-color="#f9c6cf"/>
+      <stop offset="1" stop-color="#e58a9b"/>
+    </radialGradient>
+    <radialGradient id="roseCream" cx=".38" cy=".32" r=".85">
+      <stop offset="0" stop-color="#fff8ec"/>
+      <stop offset="1" stop-color="#f0d5a8"/>
+    </radialGradient>
+    <radialGradient id="roseCoral" cx=".38" cy=".32" r=".85">
+      <stop offset="0" stop-color="#fbcfb9"/>
+      <stop offset="1" stop-color="#ee9c84"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="340" fill="url(#bg)"/>
+
+  <g fill="#ffffff" opacity=".85">
+    <path d="M92 70 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z"/>
+    <path d="M510 46 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+    <path d="M530 176 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+    <path d="M64 196 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+  </g>
+
+  <g transform="translate(300 170) scale(.9) translate(-300 -170)">
+  <ellipse cx="300" cy="326" rx="142" ry="13" fill="#cfe0d0" opacity=".75"/>
+
+  <!-- 叶片 -->
+  <g fill="#6fa87c">
+    <ellipse cx="160" cy="148" rx="42" ry="17" transform="rotate(-28 160 148)"/>
+    <ellipse cx="440" cy="148" rx="42" ry="17" transform="rotate(28 440 148)"/>
+    <ellipse cx="252" cy="70" rx="34" ry="14" transform="rotate(-54 252 70)" fill="#5f9d71"/>
+    <ellipse cx="348" cy="70" rx="34" ry="14" transform="rotate(54 348 70)" fill="#5f9d71"/>
+    <ellipse cx="188" cy="92" rx="26" ry="11" transform="rotate(-36 188 92)" fill="#7bb488"/>
+    <ellipse cx="412" cy="94" rx="26" ry="11" transform="rotate(36 412 94)" fill="#7bb488"/>
+  </g>
+
+  <!-- 小圆花苞 -->
+  <circle cx="152" cy="100" r="14" fill="#f4b9c4"/>
+  <circle cx="152" cy="100" r="7" fill="#ec9fae"/>
+  <circle cx="448" cy="102" r="14" fill="#f7c4ae"/>
+  <circle cx="448" cy="102" r="7" fill="#eb9f88"/>
+
+  <!-- 左侧玫瑰 -->
+  <circle cx="222" cy="128" r="46" fill="url(#rosePink)"/>
+  <path d="M222 147 C208 147 199 135 203 121 C208 107 225 102 237 110 C249 119 248 136 236 142 C226 147 215 142 212 133 C209 124 215 114 225 113 C233 112 239 119 237 127 C235 134 227 136 222 131 C217 126 218 118 224 117"
+        fill="none" stroke="#e07f92" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- 右侧玫瑰 -->
+  <circle cx="378" cy="130" r="46" fill="url(#roseCoral)"/>
+  <path d="M378 149 C364 149 355 137 359 123 C364 109 381 104 393 112 C405 121 404 138 392 144 C382 149 371 144 368 135 C365 126 371 116 381 115 C389 114 395 121 393 129 C391 136 383 138 378 133 C373 128 374 120 380 119"
+        fill="none" stroke="#e28d75" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- 中间玫瑰 -->
+  <circle cx="300" cy="94" r="50" fill="url(#roseCream)"/>
+  <path d="M300 114 C284 114 274 100 279 84 C284 68 304 62 318 72 C332 82 331 102 317 109 C305 115 293 109 289 99 C285 89 291 78 302 77 C311 76 318 83 316 92 C314 100 305 102 299 97 C294 92 295 84 301 83"
+        fill="none" stroke="#e7c896" stroke-width="3.8" stroke-linecap="round"/>
+
+  <!-- 礼盒 -->
+  <rect x="190" y="182" width="220" height="134" rx="20" fill="url(#boxBody)" stroke="#dcc9a6" stroke-width="4"/>
+  <rect x="172" y="156" width="256" height="42" rx="16" fill="url(#boxLid)" stroke="#dcc9a6" stroke-width="4"/>
+
+  <!-- 丝带 -->
+  <rect x="282" y="196" width="36" height="120" fill="url(#ribbon)"/>
+  <path d="M288 198 L312 198" stroke="#f3b9b6" stroke-width="3" opacity=".7"/>
+  <path d="M288 314 L312 314" stroke="#c9757d" stroke-width="3" opacity=".7"/>
+
+  <!-- 蝴蝶结 -->
+  <g>
+    <path d="M300 174 C266 142 232 148 236 172 C240 196 274 198 300 182 Z" fill="url(#ribbon)"/>
+    <path d="M300 174 C334 142 368 148 364 172 C360 196 326 198 300 182 Z" fill="url(#ribbon)"/>
+    <path d="M292 186 C284 212 272 230 254 240 L246 224 C260 214 272 198 278 180 Z" fill="#e59a9b"/>
+    <path d="M308 186 C316 212 328 230 346 240 L354 224 C340 214 328 198 322 180 Z" fill="#e59a9b"/>
+    <circle cx="300" cy="176" r="11" fill="#d9838a"/>
+    <circle cx="300" cy="176" r="5" fill="#f3b9b6" opacity=".8"/>
+  </g>
+  </g>
+</svg>
